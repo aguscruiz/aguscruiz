@@ -11,56 +11,73 @@ Check out my site at [aguscruiz.com](https://aguscruiz.com/)
 
 ---
 
-### What I'm Working On
+### Shipped in November 2026
+
+Open-source code I merged this month, mostly in the Brave desktop browser.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🦁 Brave Browser**
+**📌 Shared pinned tabs**
 
-Building the future of private browsing. Contributing to [brave-core](https://github.com/brave/brave-core) — the engine powering millions of users' daily web experience.
+Nightly and Dev on desktop now expose a Shared pinned tabs setting, so pinned tabs can be shared across every window in the same profile. The setting stays off until you turn it on.
 
-</td>
-<td width="50%" valign="top">
-
-**🎨 Nala Design System**
-
-Maintaining [Nala](https://github.com/brave/leo) — Brave's design system. Ensuring consistency across platforms while keeping things beautiful and accessible. 
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**✨ Brave AI**
-
-Designing [Brave's AI assistant](https://brave.com/leo), a tool that offers a way to have AI interact with your browser, ask questions about your tabs (active or history and bookmarks) and a powerful AI browsing mode.
+[brave-core#41970](https://github.com/brave/brave-core/pull/41970) · [brave-variations#1967](https://github.com/brave/brave-variations/pull/1967)
 
 </td>
 <td width="50%" valign="top">
 
-**🌱 Little friends garden**
+**🎨 Tab group headers**
 
-Playing with creative code like [The little friends garden](https://github.com/aguscruiz/jardin-de-amiguitos) — a cute experiment that allows people to create little shapes on the site along with your name and a social link, recapturing the old "Guestbook" magic from the early internet.
+Tab group names now sit on a solid color chip with contrasting text, so they stay readable. In vertical tabs, those chips span the full width of the tab bar.
+
+[brave-core#41821](https://github.com/brave/brave-core/pull/41821) · [brave-core#41984](https://github.com/brave/brave-core/pull/41984)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**↗️ Urlinks**
+**🖼️ Picture-in-picture**
 
-I'm designing and contributing to [Urlinks](https://github.com/0x4bs3nt/urlinks), a project that aims to provide a beautiful and free "Link in bio" site for everyone. We believe that we can offer a beautiful landing page for you without needing to charge you for it.
+Video PiP windows keep the size and position you last used for the rest of the browser session, including when you open PiP from another tab.
+
+[brave-core#42108](https://github.com/brave/brave-core/pull/42108)
+
 </td>
 <td width="50%" valign="top">
 
-**🏁 Ditherator**
+**🕵️ Private & Tor new tabs**
 
-Created [Ditherator](https://github.com/aguscruiz/ditherator) as an internal tool for Brave, that helps us create .svg image assets that are created within our branding guidelines based on an image input, without having to resort to doing photoshop magic and vectorizing of resulting images.
+Follow-up polish on the Private and Tor new tab redesign: a fully rounded search field, a grain texture on the background, and opaque info cards over it.
+
+[brave-core#41186](https://github.com/brave/brave-core/pull/41186)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**✨ Brave Recap**
+
+On desktop and tablet, the recap card fades in as the page opens. Posts shared to X and Reddit now include `#braverecap`.
+
+[brave-core#42015](https://github.com/brave/brave-core/pull/42015)
+
+</td>
+<td width="50%" valign="top">
+
+**🤖 Bravebot**
+
+Session approval and sandbox controls now live in one composer menu, and there's a Providers settings page for choosing models per service.
+
+[bravebot#3697](https://github.com/brave/bravebot/pull/3697) · [bravebot#3742](https://github.com/brave/bravebot/pull/3742)
+
 </td>
 </tr>
 </table>
+
 
 ### Connect with me!
 
