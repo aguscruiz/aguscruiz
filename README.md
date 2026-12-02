@@ -62,10 +62,6 @@ Created [Ditherator](https://github.com/aguscruiz/ditherator) as an internal too
 </tr>
 </table>
 
-### Tech & Tools
-
-- Whatever gets the job done, I'm there
-
 ### Connect with me!
 
 <div align="left">
