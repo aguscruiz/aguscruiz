@@ -3,29 +3,67 @@
 
 ### About me
 
-I'm a Design engineer and currently DesignOps lead and product designer for 🦁 Brave browser. I'm based in Buenos Aires, Argentina 🇦🇷.
+I'm a design engineer and DesignOps lead at Brave, based in Buenos Aires, Argentina.
 
-I'm passionate about design systems and creating delightful user experiences through my work. In my 20 years of experience, I've worn all sorts of design hats: packaging, branding, development, editorial, and a long list of etceteras. During most of my career though, I've focused on UX/UI and product design, and fell in love with contributing to the evolution of digital products.
+I'm a designer who also builds. I've spent 20 years in design, and today I focus on design systems, accessibility, and taking designs all the way to production-ready code with AI-assisted tools.
+
+At Brave, I lead design across the browsers, VPN, premium services, the Leo AI assistant, and Nala, our design system. I like hard problems, and I like owning the whole experience: how people interact with a product and how it feels to use.
 
 Check out my site at [aguscruiz.com](https://aguscruiz.com/)
 
 ---
 
-### Shipped in December 2026
-
-Open-source work from this month, starting with my own projects, then the Brave desktop browser.
+### Pinned projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🔮 VoiceOrb**
+**🌱 Jardín de los amiguitos**
 
-Redesigned the orb and UI: a liquid core in glass shells, sound rings, and motion for each state. The app moved to Vite, with a single dock, live captions, a mic level meter, and new brand assets.
+A shared 3D garden where every new visitor grows a little friend of their own.
 
-[voiceorb](https://github.com/aguscruiz/voiceorb) · [redesign commit](https://github.com/aguscruiz/voiceorb/commit/8a82b069802e77b3f4601a34587675026441fed0)
+[jardindeamiguitos.vercel.app](https://jardindeamiguitos.vercel.app/)
 
 </td>
+<td width="50%" valign="top">
+
+**🔮 VoiceOrb**
+
+A 3D orb prototype for voice assistants that reacts as it listens, thinks, and speaks.
+
+[voiceorb](https://github.com/aguscruiz/voiceorb) · [voiceorb.vercel.app](https://voiceorb.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**✨ Hologram Generator**
+
+Turns your words or a picture into a hologram on a glass plate, which shifts as you look around it.
+
+[hologrammer.vercel.app](https://hologrammer.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+**🏁 Ditherator**
+
+Turns images into dithered SVG art, with patterns you can customize.
+
+[ditherator](https://github.com/aguscruiz/ditherator) · [ditherator.vercel.app](https://ditherator.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+### Shipped in December 2026
+
+Open-source code I merged in the Brave desktop browser this month.
+
+<table>
+<tr>
 <td width="50%" valign="top">
 
 **🌙 Night Mode**
@@ -35,8 +73,6 @@ Desktop Settings now has a Night Mode toggle that forces dark mode on web conten
 [brave-core#42101](https://github.com/brave/brave-core/pull/42101)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🎁 Desktop onboarding**
@@ -46,6 +82,8 @@ The welcome flow uses the new desktop onboarding style: a background image on ev
 [brave-core#42491](https://github.com/brave/brave-core/pull/42491) · [brave-core#42618](https://github.com/brave/brave-core/pull/42618)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **✨ Leo full page**
@@ -55,8 +93,6 @@ The Leo AI full page now matches the new design, with a bordered conversation fr
 [brave-core#42517](https://github.com/brave/brave-core/pull/42517)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **📌 Pinned tab reset**
@@ -64,15 +100,6 @@ The Leo AI full page now matches the new design, with a bordered conversation fr
 Closing a pinned tab with the keyboard shortcut, or double-clicking it, now returns it to the page it was pinned for instead of closing it. The context menu and middle-click still close it.
 
 [brave-core#41994](https://github.com/brave/brave-core/pull/41994) · [brave-core#42843](https://github.com/brave/brave-core/pull/42843)
-
-</td>
-<td width="50%" valign="top">
-
-**🪟 Tab bar spacing**
-
-Horizontal tabs now have consistent spacing, including in compact mode. A follow-up keeps the top border of restored Windows windows from covering the space above the tabs.
-
-[brave-core#42298](https://github.com/brave/brave-core/pull/42298) · [brave-core#42421](https://github.com/brave/brave-core/pull/42421)
 
 </td>
 </tr>
