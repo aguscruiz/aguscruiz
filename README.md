@@ -19,7 +19,7 @@ Check out my site at [aguscruiz.com](https://aguscruiz.com/)
 <tr>
 <td width="50%" valign="top">
 
-**🌱 Jardín de los amiguitos**
+<img src="https://jardindeamiguitos.vercel.app/icon/32?7ed224ff8ef73bd6" width="16" height="16" alt="" /> **Jardín de los amiguitos**
 
 A shared 3D garden where every new visitor grows a little friend of their own.
 
@@ -28,7 +28,7 @@ A shared 3D garden where every new visitor grows a little friend of their own.
 </td>
 <td width="50%" valign="top">
 
-**🔮 VoiceOrb**
+<img src="https://voiceorb.vercel.app/assets/favicon-32x32.png" width="16" height="16" alt="" /> **VoiceOrb**
 
 A 3D orb prototype for voice assistants that reacts as it listens, thinks, and speaks.
 
@@ -39,7 +39,7 @@ A 3D orb prototype for voice assistants that reacts as it listens, thinks, and s
 <tr>
 <td width="50%" valign="top">
 
-**✨ Hologram Generator**
+<img src="https://hologrammer.vercel.app/apple-touch-icon.png" width="16" height="16" alt="" /> **Hologram Generator**
 
 Turns your words or a picture into a hologram on a glass plate, which shifts as you look around it.
 
@@ -48,7 +48,7 @@ Turns your words or a picture into a hologram on a glass plate, which shifts as 
 </td>
 <td width="50%" valign="top">
 
-**🏁 Ditherator**
+<img src="https://ditherator.vercel.app/favicon-32x32.png" width="16" height="16" alt="" /> **Ditherator**
 
 Turns images into dithered SVG art, with patterns you can customize.
 
