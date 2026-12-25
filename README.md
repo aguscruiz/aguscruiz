@@ -11,73 +11,72 @@ Check out my site at [aguscruiz.com](https://aguscruiz.com/)
 
 ---
 
-### Shipped in November 2026
+### Shipped in December 2026
 
-Open-source code I merged this month, mostly in the Brave desktop browser.
+Open-source work from this month, starting with my own projects, then the Brave desktop browser.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**📌 Shared pinned tabs**
+**🔮 VoiceOrb**
 
-Nightly and Dev on desktop now expose a Shared pinned tabs setting, so pinned tabs can be shared across every window in the same profile. The setting stays off until you turn it on.
+Redesigned the orb and UI: a liquid core in glass shells, sound rings, and motion for each state. The app moved to Vite, with a single dock, live captions, a mic level meter, and new brand assets.
 
-[brave-core#41970](https://github.com/brave/brave-core/pull/41970) · [brave-variations#1967](https://github.com/brave/brave-variations/pull/1967)
-
-</td>
-<td width="50%" valign="top">
-
-**🎨 Tab group headers**
-
-Tab group names now sit on a solid color chip with contrasting text, so they stay readable. In vertical tabs, those chips span the full width of the tab bar.
-
-[brave-core#41821](https://github.com/brave/brave-core/pull/41821) · [brave-core#41984](https://github.com/brave/brave-core/pull/41984)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🖼️ Picture-in-picture**
-
-Video PiP windows keep the size and position you last used for the rest of the browser session, including when you open PiP from another tab.
-
-[brave-core#42108](https://github.com/brave/brave-core/pull/42108)
+[voiceorb](https://github.com/aguscruiz/voiceorb) · [redesign commit](https://github.com/aguscruiz/voiceorb/commit/8a82b069802e77b3f4601a34587675026441fed0)
 
 </td>
 <td width="50%" valign="top">
 
-**🕵️ Private & Tor new tabs**
+**🌙 Night Mode**
 
-Follow-up polish on the Private and Tor new tab redesign: a fully rounded search field, a grain texture on the background, and opaque info cards over it.
+Desktop Settings now has a Night Mode toggle that forces dark mode on web content while the browser is in dark mode. Open tabs update right away, with no relaunch.
 
-[brave-core#41186](https://github.com/brave/brave-core/pull/41186)
+[brave-core#42101](https://github.com/brave/brave-core/pull/42101)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**✨ Brave Recap**
+**🎁 Desktop onboarding**
 
-On desktop and tablet, the recap card fades in as the page opens. Posts shared to X and Reddit now include `#braverecap`.
+The welcome flow uses the new desktop onboarding style: a background image on every step, a centered first-step card, updated copy, and animated step changes.
 
-[brave-core#42015](https://github.com/brave/brave-core/pull/42015)
+[brave-core#42491](https://github.com/brave/brave-core/pull/42491) · [brave-core#42618](https://github.com/brave/brave-core/pull/42618)
 
 </td>
 <td width="50%" valign="top">
 
-**🤖 Bravebot**
+**✨ Leo full page**
 
-Session approval and sandbox controls now live in one composer menu, and there's a Providers settings page for choosing models per service.
+The Leo AI full page now matches the new design, with a bordered conversation frame, a restyled header, the sidebar toggle moved into that header, and a collapsed sidebar rail.
 
-[bravebot#3697](https://github.com/brave/bravebot/pull/3697) · [bravebot#3742](https://github.com/brave/bravebot/pull/3742)
+[brave-core#42517](https://github.com/brave/brave-core/pull/42517)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**📌 Pinned tab reset**
+
+Closing a pinned tab with the keyboard shortcut, or double-clicking it, now returns it to the page it was pinned for instead of closing it. The context menu and middle-click still close it.
+
+[brave-core#41994](https://github.com/brave/brave-core/pull/41994) · [brave-core#42843](https://github.com/brave/brave-core/pull/42843)
+
+</td>
+<td width="50%" valign="top">
+
+**🪟 Tab bar spacing**
+
+Horizontal tabs now have consistent spacing, including in compact mode. A follow-up keeps the top border of restored Windows windows from covering the space above the tabs.
+
+[brave-core#42298](https://github.com/brave/brave-core/pull/42298) · [brave-core#42421](https://github.com/brave/brave-core/pull/42421)
 
 </td>
 </tr>
 </table>
-
 
 ### Connect with me!
 
